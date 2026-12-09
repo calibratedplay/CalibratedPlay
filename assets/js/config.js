@@ -3,7 +3,7 @@
    They are injected into every page automatically.
    ========================================================= */
 window.SITE_CONFIG = {
-  companyName: "Your Company Name",
-  email: "hello@yourcompany.com",
+  companyName: "Calibrated Play Studio",
+  email: "calibratedplay@gmail.com",
   location: "Remote-first · Worldwide"
 };
